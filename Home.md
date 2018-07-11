@@ -22,4 +22,4 @@ We want to help by:
 * Developing a store and forward mechanism for retrieving data from the field for later upload to the Cacophony API Server
 * creating a baseline dataset for our forest so we can measure the effectiveness of predator control over time
 
-You can see more information on our prototype unit here
+You can see more information on [our prototype unit here](https://github.com/geekstuffnz/rpic12r/wiki/Prototype-Components)
