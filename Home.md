@@ -1,5 +1,5 @@
-### Welcome to the rpiC12R project wiki 
-We are developing a Raspberry Pi based implementation of the [Cacophonometer](https://cacophony.org.nz/technology) birdsong recorder from [The Cacophony Project](https://cacophony.org.nz/). 
+### Welcome to the rpiC12R project 
+This wiki will record progress and useful information as we develop a Raspberry Pi based implementation of the [Cacophonometer](https://cacophony.org.nz/technology) birdsong recorder from [The Cacophony Project](https://cacophony.org.nz/). 
 
 From their website description...
 > *This is where the Cacophony Project started. **The Cacophonometer** is an Android application which wakes up at regular intervals, records audio and then uploads it to the Cacophony Project API server for analysis. Among other things, the recordings can be used to make estimates of bird population health.* 
