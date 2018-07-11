@@ -1,5 +1,5 @@
 ### Development Environment
-We use Linux for devlopment and Raspian OS for the runtime.
+We use Linux for development and Raspian OS for the runtime.
 
 ### Approach
 * A Real Time Clock on the rPi UPS add-on board can be programmed to power-on the pi at a specified time in the future.
