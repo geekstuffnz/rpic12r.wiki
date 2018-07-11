@@ -13,7 +13,7 @@ We use Linux for devlopment and Raspian OS for the runtime.
 
 ## Components
 ### Raspberry Pi
-
+Using a rPi Model A+ with 512MB RAM and a 16GB disk running Raspian GNU/Linux 9
 <img src="https://github.com/geekstuffnz/rpic12r/blob/master/docs/images/rpiaplus.jpg" width="400" />
 
 ### Battery-backed UPS and Real-time Clock for Raspberry Pi
