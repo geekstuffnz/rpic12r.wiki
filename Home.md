@@ -27,6 +27,6 @@ We want to help by:
 * Enabling capture of high-quality 4-channel spatial-audio recordings of birdsong for later analysis and classification  using emerging AI/ML tools
 * Developing a store and forward mechanism for retrieving data from the field for later upload to the Cacophony API Server
 * creating a baseline dataset for our own forest so we can measure the effectiveness of predator control measures over time
-* 
+* building cool little machines that operate _in the wild_
 
 You can see more information on [our prototype unit here](https://github.com/geekstuffnz/rpic12r/wiki/Prototype-Components)
