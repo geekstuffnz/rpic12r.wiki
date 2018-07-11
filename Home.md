@@ -1,16 +1,22 @@
-Welcome to the rpiC12R wiki. 
+### Welcome to the rpiC12R project wiki 
 We are developing a Raspberry Pi based implementation of the [Cacophonometer](https://cacophony.org.nz/technology) birdsong recorder from [The Cacophony Project](https://cacophony.org.nz/). 
 
-From their website...
-> *This is where the Cacophony Project started. The Cacophonometer is an Android application which wakes up at regular intervals, records audio and then uploads it to the Cacophony Project API server for analysis. Among other things, the recordings can be used to make estimates of bird population health.* 
+From their website description...
+> *This is where the Cacophony Project started. **The Cacophonometer** is an Android application which wakes up at regular intervals, records audio and then uploads it to the Cacophony Project API server for analysis. Among other things, the recordings can be used to make estimates of bird population health.* 
 
 ### Motivation
-We are the proud custodians of a Native NZ Beech Forest.
+We are the proud custodians of this Native NZ Beech Forest.
 ![The OurTrees Forest](https://github.com/geekstuffnz/rpic12r/blob/master/docs/images/OurTreesForest1024.jpeg)
-Some challenges are:
-* our forest is *off-grid* - no internet, no cellphone, no electricity
-* it is a three hour drive to the forest from our home
-* visits to our forest are sometimes weeks apart
+
+Like the founders of The Cacophony Project we are in awe of the beauty of our native birdsong and deeply troubled by the impact that introduced predators have on our indigenous forests and birdlife. On the basis that 
+
+> _If you can't measure it, you can't manage it_
+
+we were seeking a smart way of measuring birdlife in our forest however it's location presents some challenges:
+
+* it is *off-grid* - no internet, no cellphone, no electricity
+* it is a three hour drive from our home so the gear needs to be standalone and robust
+* visits to our forest are sometimes weeks apart so a _store and forward_ approach is required for data
  
 We support the goals of The Cacophony Project in:
 * Using technology to take Elimination of Introduced Predators *(eg. stoats, rats, wasps etc)* to the next level
