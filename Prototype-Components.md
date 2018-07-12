@@ -23,7 +23,7 @@ Guessing that additional batteries hooked up in parallel will increase runtime. 
 <img src="https://github.com/geekstuffnz/rpic12r/blob/master/docs/images/rpiups.jpg" width="400" />
 
 ### PS3 Move Webcam with 4-Channel Spatial Microphone Array
-While looking at USB microphone solutions google turned up this little beastie. The camera is only 640x480 (remember VGA) **_but_** this unit also contains 4 Directional Microphones capable of recording at 192kHz.
+While looking at USB microphone solutions google turned up this little beastie. The camera is only 640x480 (remember VGA) **_but_** this unit also contains 4 Directional Microphones capable of recording at 192kHz. This could work nicely as we are only interested in Audio, not the camera.
 This gives us the option of capturing 4-channel spatial audio so theoretically we can record not only the individual birdsong but also determine the direction it came from.
 The 4-channel audio can be mixed-down to stereo if required for existing processing pipelines.  
 
