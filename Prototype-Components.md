@@ -39,7 +39,7 @@ It's Grey and it's Ugly, but it's weather-resistent. Might paint it Green to ble
 | ------------- |:-------------| -----:|
 |Raspberry Pi A+|Cut-down rPi with lower power requirements|$ 45|
 |microSDHC Card|8GB SD card with Raspian OS|$ 15|
-|PS3 Move Camera|USB Webcam (640x480) with 4-channel spatial microphone array. Second hand units readily available on TradeMe|$ 20|
+|PS3 Move Camera|USB Webcam (640x480) with 4-channel spatial microphone array. Second hand units readily available on TradeMe for 15-20 dollars|$ 20|
 |rPi UPS board| power extension board with RTC and serial interface - AliExpress|$ 35|
 |Batteries|2 x 18650 ~3000mah Li-Ion batteries for the UPS/RTC board|$ 40|
 |Case|Sealed ABS Enclosure - 171 x 121 x 80mm|$ 27|
