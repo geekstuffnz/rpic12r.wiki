@@ -1,3 +1,24 @@
+### Overview
+The PS3 Eye webcam contains a _4-element uniform linear array_ of microphones. 
+
+I did some googling on sound analysis and fell into a wormhole .. so here goes.
+
+Direction of Audio (DOA) can be determined mathematically by analysing the time/level difference of a sound reaching each microphone. Once DOA is established it is possible to _track_ that sound, separating it from the background noise. This can potentially be used to discriminate between simultaneous calls from birds of the same species for more accurate counting of individual birds.
+
+I found there are a number of algorithms that implement _Signal Separation_ using linear mic arrays developed under the banner of _[SiSEC - a Community Based Signal Separation Evaluation Campaign](https://sisec.inria.fr/)_  
+
+Periodically they publish test datasets (2-channel & 4-channel audio ) and researchers submit algorithms to extract individual conversations from a mixed up jumble of background noise and multiple sound sources. 
+The reference mic setups used are like this:
+
+<img src="https://github.com/geekstuffnz/rpic12r/blob/master/docs/images/DOA.png" width="400" />
+
+The PS3 Mic Array is not as wide as the above however the same principles apply (I believe. If not then it would be possible to create a wider array by _spreading_ the PS3 mics wider with a bit of pipe, wire and solder.
+
+Some example datasets and results from SiSEC can be found [on their Wiki](http://sisec2010.wiki.irisa.fr/tiki-indexa8a1.html?page=Source+separation+in+the+presence+of+real-world+background+noise)
+
+Interesting stuff that may be useful down the track however the immediate focus is to get the audio-capture up and running so I dissected a camera _to see what's inside_  
+
+### Images
 <img src="https://github.com/geekstuffnz/rpic12r/blob/master/docs/images/Cam.jpg" width="1024" />
 
 <img src="https://github.com/geekstuffnz/rpic12r/blob/master/docs/images/CamFront.jpg" width="1024" />
