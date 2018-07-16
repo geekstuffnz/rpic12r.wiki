@@ -34,4 +34,18 @@ Interesting stuff that may be useful down the track however the immediate focus 
 
 <img src="https://github.com/geekstuffnz/rpic12r/blob/master/docs/images/CamCircuit2.jpg" width="1024" />
 
+### Useful Links
+
+https://renatocunha.com/blog/2012/04/playstation-eye-audio-linux/
+
+https://www.raspberrypi.org/forums/viewtopic.php?t=171631
+
+https://www.raspberrypi.org/forums/viewtopic.php?t=181578
+
+http://www.reid.ai/2009/11/ps3-eye-4-channel-audio-tests-on-ubuntu.html
+
+
+
+
+
 
