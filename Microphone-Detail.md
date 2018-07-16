@@ -1,5 +1,6 @@
 ### Overview
-The PS3 Eye webcam contains a _4-element uniform linear array_ of microphones. 
+The PS3 Eye webcam contains a _4-element uniform linear array_ of microphones and supporting circuitry to give me 4 channels of sound over a USB cable. 
+I'm not interested in the camera and will seek some way of powering it off while retaining access to the audio from the mics. 
 
 I did some googling on sound analysis and fell into a wormhole .. so here goes.
 
