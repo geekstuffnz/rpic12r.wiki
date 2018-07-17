@@ -44,7 +44,9 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=181578
 
 http://www.reid.ai/2009/11/ps3-eye-4-channel-audio-tests-on-ubuntu.html
 
+https://www.behance.net/gallery/8955421/Hacking-Sony-PS3-Eye-Camera
 
+OmniVision OV0538 Webcam Chip (used in PS3 Eye -  [Datasheet](https://github.com/geekstuffnz/rpic12r/blob/master/docs/datasheets/OV538-B88.pdf))
 
 
 
