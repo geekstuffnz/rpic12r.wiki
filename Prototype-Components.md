@@ -1,3 +1,7 @@
+### Prototype 01
+<img src="https://github.com/geekstuffnz/rpic12r/blob/master/docs/images/proto1.jpg" width="400" />
+<img src="https://github.com/geekstuffnz/rpic12r/blob/master/docs/images/Micrs.jpg" width="400" />
+
 ### Development Environment
 We use Linux for development and Raspian OS for the runtime.
 
